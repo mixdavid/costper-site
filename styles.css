@@ -1,0 +1,171 @@
+/* CostPer — Editorial Paper. Canvas #F7F7F5, Forest Emerald #1B7F5C. */
+
+:root {
+  --canvas: #F7F7F5;
+  --surface: #FFFFFF;
+  --accent: #1B7F5C;
+  --accent-soft: rgba(27, 127, 92, 0.08);
+  --text-primary: #1C1C1E;
+  --text-secondary: #4A4A4E;
+  --text-tertiary: #8E8E93;
+  --hairline: rgba(28, 28, 30, 0.08);
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--canvas);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 48px 24px 72px;
+}
+
+header.site {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--hairline);
+  margin-bottom: 40px;
+}
+
+.wordmark {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: var(--text-primary);
+  text-decoration: none;
+}
+
+.wordmark .dot { color: var(--accent); }
+
+nav.site { display: flex; gap: 18px; flex-wrap: wrap; }
+
+nav.site a {
+  font-size: 14px;
+  color: var(--text-secondary);
+  text-decoration: none;
+}
+
+nav.site a:hover, nav.site a[aria-current="page"] { color: var(--accent); }
+
+h1 {
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.lede {
+  font-size: 17px;
+  color: var(--text-secondary);
+  margin-bottom: 32px;
+}
+
+.updated {
+  font-size: 13px;
+  color: var(--text-tertiary);
+  margin-bottom: 28px;
+}
+
+section.doc { margin-bottom: 26px; }
+
+section.doc p {
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+a { color: var(--accent); }
+
+p a, li a { text-decoration: underline; text-underline-offset: 2px; }
+
+ul.plain { list-style: none; }
+
+.card-list { display: grid; gap: 12px; margin: 28px 0; }
+
+.card {
+  display: block;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  padding: 18px 20px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.card:hover { border-color: var(--accent); }
+
+.card .title { font-weight: 600; font-size: 16px; }
+
+.card .title .arrow { color: var(--accent); }
+
+.card .sub { font-size: 14px; color: var(--text-secondary); margin-top: 2px; }
+
+.pill {
+  display: inline-block;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 999px;
+  padding: 4px 12px;
+  margin-bottom: 16px;
+}
+
+.faq { margin-bottom: 24px; }
+
+.faq p { font-size: 15px; color: var(--text-secondary); }
+
+.faq ol, .faq ul {
+  margin: 8px 0 0 20px;
+  font-size: 15px;
+  color: var(--text-secondary);
+}
+
+.faq li { margin-bottom: 4px; }
+
+.contact-box {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 14px;
+  padding: 20px;
+  margin-top: 32px;
+}
+
+.contact-box p { font-size: 15px; color: var(--text-secondary); }
+
+footer.site {
+  margin-top: 56px;
+  padding-top: 20px;
+  border-top: 1px solid var(--hairline);
+  font-size: 13px;
+  color: var(--text-tertiary);
+}
+
+footer.site a { color: var(--text-secondary); text-decoration: none; }
+
+footer.site a:hover { color: var(--accent); }
+
+@media (max-width: 480px) {
+  .page { padding: 32px 20px 56px; }
+  h1 { font-size: 27px; }
+  header.site { flex-direction: column; align-items: flex-start; gap: 10px; }
+}
